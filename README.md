@@ -32,6 +32,7 @@ https://bxjt123.github.io/bzgCard/
 │   └── core.css
 ├── layui
 ├── data.enc
+├── LICENSE
 └── README.md
 ```
 
