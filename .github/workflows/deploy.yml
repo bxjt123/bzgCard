@@ -9,6 +9,7 @@ on:
       - 'data.enc'
       - 'js/**'
       - 'css/**'
+  workflow_dispatch:
 
 permissions:
   contents: read
